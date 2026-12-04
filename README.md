@@ -11,6 +11,7 @@
 ```text
 tp3-web_info_retrieval/
 ├── README.md
+├── TP3_WEB_INFO_RETRIEVAL_Brahim_Mehdi_Boussada.ipynb
 ├── requirements.txt
 ├── data/
 │   └── corpus.csv
@@ -27,7 +28,6 @@ tp3-web_info_retrieval/
 │   ├── test_similarity.py
 │   ├── test_vector_space_model.py
 │   └── test_bm25.py
-├── TP3_WEB_INFO_RETRIEVAL_Brahim_Mehdi_Boussada.ipynb
 └── report/
     ├── TP3_report.pdf
     └── results/
