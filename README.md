@@ -9,7 +9,7 @@
 
 ## Repository Structure
 ```text
-TP3_Information_Retrieval_Models_Similarity/
+tp3-web_info_retrieval/
 ├── README.md
 ├── requirements.txt
 ├── data/
@@ -27,8 +27,7 @@ TP3_Information_Retrieval_Models_Similarity/
 │   ├── test_similarity.py
 │   ├── test_vector_space_model.py
 │   └── test_bm25.py
-├── notebooks/
-│   └── TP3_experiments.ipynb
+├── TP3_WEB_INFO_RETRIEVAL_Brahim_Mehdi_Boussada.ipynb
 └── report/
     ├── TP3_report.pdf
     └── results/
