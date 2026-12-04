@@ -1,0 +1,33 @@
+query,doc_id,boolean,jaccard,dice,tfidf_cosine,bm25
+machine learning,D1,Retrieved,0.4000,0.5714,0.4852,1.9099
+machine learning,D2,Not retrieved,0.0000,0.0000,0.0000,0.0000
+machine learning,D3,Retrieved,0.4000,0.5714,0.4852,1.9099
+machine learning,D4,Not retrieved,0.0000,0.0000,0.0000,0.0000
+machine learning,D5,Not retrieved,0.0000,0.0000,0.0000,0.0000
+machine learning,D6,Retrieved,0.3333,0.5000,0.3483,1.7542
+machine learning,D7,Not retrieved,0.0000,0.0000,0.0000,0.0000
+machine learning,D8,Not retrieved,0.0000,0.0000,0.0000,0.0000
+information retrieval,D1,Not retrieved,0.0000,0.0000,0.0000,0.0000
+information retrieval,D2,Retrieved,0.4000,0.5714,0.6325,1.9099
+information retrieval,D3,Retrieved,0.4000,0.5714,0.4852,1.9099
+information retrieval,D4,Not retrieved,0.0000,0.0000,0.0000,0.0000
+information retrieval,D5,Not retrieved,0.1667,0.2857,0.2042,0.9549
+information retrieval,D6,Not retrieved,0.0000,0.0000,0.0000,0.0000
+information retrieval,D7,Not retrieved,0.0000,0.0000,0.0000,0.0000
+information retrieval,D8,Not retrieved,0.1667,0.2857,0.2042,0.9549
+search algorithms,D1,Not retrieved,0.1667,0.2857,0.2426,0.9549
+search algorithms,D2,Not retrieved,0.1667,0.2857,0.3162,0.9549
+search algorithms,D3,Not retrieved,0.0000,0.0000,0.0000,0.0000
+search algorithms,D4,Retrieved,0.4000,0.5714,0.4084,1.9099
+search algorithms,D5,Not retrieved,0.1667,0.2857,0.2042,0.9549
+search algorithms,D6,Not retrieved,0.0000,0.0000,0.0000,0.0000
+search algorithms,D7,Not retrieved,0.1667,0.2857,0.1797,0.9549
+search algorithms,D8,Not retrieved,0.0000,0.0000,0.0000,0.0000
+data analysis,D1,Not retrieved,0.1667,0.2857,0.1464,0.9549
+data analysis,D2,Not retrieved,0.0000,0.0000,0.0000,0.0000
+data analysis,D3,Not retrieved,0.0000,0.0000,0.0000,0.0000
+data analysis,D4,Not retrieved,0.0000,0.0000,0.0000,0.0000
+data analysis,D5,Not retrieved,0.0000,0.0000,0.0000,0.0000
+data analysis,D6,Retrieved,0.3333,0.5000,0.5774,2.5410
+data analysis,D7,Not retrieved,0.0000,0.0000,0.0000,0.0000
+data analysis,D8,Not retrieved,0.1667,0.2857,0.1232,0.9549
