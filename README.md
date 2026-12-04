@@ -46,7 +46,7 @@ tp3-web_info_retrieval/
    ```bash
    python -m unittest discover -s tests -v
    ```
-3. Open and run `notebooks/TP3_experiments.ipynb` (in Google Colab or Jupyter Notebook). All core algorithms are imported directly from `src/`.
+3. Open and run `TP3_WEB_INFO_RETRIEVAL_Brahim_Mehdi_Boussada.ipynb` (in Google Colab or Jupyter Notebook). All core algorithms are imported directly from `src/`.
 
 ## Module Overview
 - `src/preprocessing.py`: Shared lowercase + regex (`[a-z0-9]+`) tokenizer and CSV corpus loader reused identically across all documents, queries, and models.
